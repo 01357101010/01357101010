@@ -1,3 +1,5 @@
+https://camo.githubusercontent.com/a82523d6df7b075b6e1a667fee4c6430521d5609232d6d965da98f3890c10044/68747470733a2f2f726561646d652d747970696e672d7376672e64656d6f6c61622e636f6d3f666f6e743d466972612b436f64652670617573653d3130303026636f6c6f723d3030443446462663656e7465723d74727565267643656e7465723d747275652677696474683d373030266c696e65733d437962657273656375726974793b526576657273652b456e67696e656572696e673b4d616c776172652b416e616c797369733b432532422532423b417373656d626c793b47616d652b53656375726974792b5265736561726368
+
 <img width="1000" height="10" alt="115834477-dbab4500-a447-11eb-908a-139a6edaec5c" src="https://github.com/user-attachments/assets/44518502-e8f8-4086-a39c-774d21173eb1" />
 # 💫 About Me:
 🔭 I'm currently working on Gaming Mods\Discord integration\CRM Frameworks<br>🌱 I'm currently learning CRM Programming<br>👯 I'm trying to collaborate on .NET projects / gaming ideas<br>🤔 I'm looking for help with python<br>💬 Ask me about Android(.apk)/Java Idea, GFX Designs OS Distro Integration, SMM Panel, Media Marketing<br>📫 How to reach me: Telegram/Discord<br>😄 Pronoun: Freak of Nature<br>⚡ Fun fact: I'm OLD and being offended doesn't exist in my life
