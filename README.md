@@ -1,4 +1,4 @@
-<img width="700" height="50" alt="68747470733a2f2f726561646d652d747970696e672d7376672e64656d6f6c61622e636f6d3f666f6e743d466972612b436f64652670617573653d3130303026636f6c6f723d3030443446462663656e7465723d74727565267643656e7465723d74727565267769647468" src="https://github.com/user-attachments/assets/a9e79d77-89c8-43f0-b663-af1435c2068d" />
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=11D4F7&width=435&lines=Cyber+Security;Game+Security+Reseearch;Revearse+Engineering;Malware+Analysis;C%2B%2B+~+Java;Arma%5CHD2+Modder)](https://git.io/typing-svg)
 
 
 <img width="1000" height="10" alt="115834477-dbab4500-a447-11eb-908a-139a6edaec5c" src="https://github.com/user-attachments/assets/44518502-e8f8-4086-a39c-774d21173eb1" />
